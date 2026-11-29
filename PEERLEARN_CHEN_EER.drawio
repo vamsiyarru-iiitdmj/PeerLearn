@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Antigravity AI">
   <diagram id="peerlearn-chen-eer-v2" name="PeerLearn Chen &amp; EER Conceptual Diagram">
-    <mxGraphModel dx="1520" dy="1002" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4800" pageHeight="3600" math="0" shadow="0">
+    <mxGraphModel dx="950" dy="626" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4800" pageHeight="3600" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -89,10 +89,7 @@
           <mxGeometry height="35" width="90" x="1790" y="20" as="geometry" />
         </mxCell>
         <mxCell id="att_acad_cgpa" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="cgpa" vertex="1">
-          <mxGeometry height="35" width="90" x="1900" y="20" as="geometry" />
-        </mxCell>
-        <mxCell id="att_acad_credits" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="credits" vertex="1">
-          <mxGeometry height="35" width="90" x="2010" y="20" as="geometry" />
+          <mxGeometry height="35" width="90" x="1960" y="5" as="geometry" />
         </mxCell>
         <mxCell id="att_acad_batch" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="batch" vertex="1">
           <mxGeometry height="35" width="90" x="2120" y="20" as="geometry" />
@@ -113,9 +110,6 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e_acad_cgpa" edge="1" parent="1" source="ent_acad" style="endArrow=none;strokeColor=#666666;" target="att_acad_cgpa">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e_acad_credits" edge="1" parent="1" source="ent_acad" style="endArrow=none;strokeColor=#666666;" target="att_acad_credits">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e_acad_batch" edge="1" parent="1" source="ent_acad" style="endArrow=none;strokeColor=#666666;" target="att_acad_batch">
@@ -211,13 +205,7 @@
         <mxCell id="att_lrn_cgpa" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="target_cgpa" vertex="1">
           <mxGeometry height="35" width="95" x="1190" y="540" as="geometry" />
         </mxCell>
-        <mxCell id="att_lrn_mode" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=10;" value="student_mode_last_seen" vertex="1">
-          <mxGeometry height="35" width="145" x="1150" y="585" as="geometry" />
-        </mxCell>
         <mxCell id="e_lrn_cgpa" edge="1" parent="1" source="ent_learner" style="endArrow=none;strokeColor=#666666;" target="att_lrn_cgpa">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e_lrn_mode" edge="1" parent="1" source="ent_learner" style="endArrow=none;strokeColor=#666666;" target="att_lrn_mode">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="ent_tutor" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2.5;" value="TUTOR&#xa;(Subclass)" vertex="1">
@@ -258,12 +246,6 @@
         </mxCell>
         <mxCell id="rel_certified" parent="1" style="shape=rhombus;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" value="Certified_In" vertex="1">
           <mxGeometry height="70" width="160" x="2950" y="545" as="geometry" />
-        </mxCell>
-        <mxCell id="att_rel_cert_at" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.5;fontSize=10;fontStyle=2;" value="certified_at" vertex="1">
-          <mxGeometry height="34" width="100" x="2980" y="480" as="geometry" />
-        </mxCell>
-        <mxCell id="e_cert_attr" edge="1" parent="1" source="rel_certified" style="endArrow=none;strokeColor=#9673a6;strokeWidth=1.5;" target="att_rel_cert_at">
-          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e_tutor_cert" edge="1" parent="1" source="ent_tutor" style="endArrow=none;strokeColor=#82b366;strokeWidth=2;" target="rel_certified">
           <mxGeometry relative="1" as="geometry" />
